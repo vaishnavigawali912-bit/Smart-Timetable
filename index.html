@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Timetable</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        header {
+            background: #4CAF50;
+            color: white;
+            padding: 20px;
+        }
+        h1 {
+            margin: 0;
+        }
+        .container {
+            margin-top: 40px;
+        }
+        input, button {
+            padding: 10px;
+            margin: 10px;
+            width: 200px;
+        }
+        table {
+            margin: 20px auto;
+            border-collapse: collapse;
+            width: 80%;
+        }
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+        th {
+            background: #4CAF50;
+            color: white;
+        }
+        th, td {
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>📅 Smart Timetable</h1>
+    <p>Manage your daily schedule easily</p>
+</header>
+
+<div class="container">
+    <input type="text" id="subject" placeholder="Enter Subject">
+    <input type="text" id="time" placeholder="Enter Time">
+    <button onclick="addEntry()">Add</button>
+
+    <table id="timetable">
+        <tr>
+            <th>Subject</th>
+            <th>Time</th>
+        </tr>
+    </table>
+</div>
+
+<script>
+    function addEntry() {
+        let subject = document.getElementById("subject").value;
+        let time = document.getElementById("time").value;
+
+        if(subject === "" || time === "") {
+            alert("Please fill all fields");
+            return;
+        }
+
+        let table = document.getElementById("timetable");
+        let row = table.insertRow();
+
+        row.insertCell(0).innerText = subject;
+        row.insertCell(1).innerText = time;
+
+        document.getElementById("subject").value = "";
+        document.getElementById("time").value = "";
+    }
+</script>
+
+</body>
+</html>
