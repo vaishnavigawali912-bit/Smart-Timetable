@@ -1,0 +1,24 @@
+// Version: 1.0.0
+type ClassEntry__969644011 =
+  {
+    colorIndex : Nat;
+    day : Nat;
+    endTime : TimeString__1036245311;
+    id : ClassId__805055241;
+    instructor : Text;
+    startTime : TimeString__1036245311;
+    subject : Text
+  };
+type ClassId__805055241 = Nat;
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+type TimeString__1036245311 = Text;
+actor {
+  stable classes :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?ClassEntry__969644011]];
+      var elementIndex : Nat__490723111
+    };
+  stable nextClassId : {var value : Nat}
+};

@@ -1,0 +1,22 @@
+{
+  "overview": "A responsive Smart Timetable app for managing your weekly class schedule. Add, edit, and delete classes across a 7-column weekly grid, see today's schedule at a glance, and get reminders for upcoming classes.",
+  "features": [
+    "Weekly 7-column timetable grid with color-coded class cards",
+    "Add/edit/delete classes via form modal with validation",
+    "Today's schedule card with live status indicators",
+    "Reminders for next 3 upcoming classes with countdown timers",
+    "Browser desktop notifications 15 minutes before class",
+    "Fully responsive layout for mobile and desktop",
+    "Data persistence via Motoko backend"
+  ],
+  "category": "productivity",
+  "tags": [
+    "timetable",
+    "schedule",
+    "classes",
+    "weekly-planner",
+    "reminders",
+    "productivity"
+  ],
+  "last_updated": "2026-04-21T08:34:00.944Z"
+}

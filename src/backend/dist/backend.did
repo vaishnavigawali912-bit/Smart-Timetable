@@ -1,0 +1,42 @@
+type UpdateResult = 
+ variant {
+   err: text;
+   ok: ClassEntry;
+ };
+type TimeString = text;
+type DeleteResult = 
+ variant {
+   err: text;
+   ok;
+ };
+type ClassInput = 
+ record {
+   colorIndex: nat;
+   day: nat;
+   endTime: TimeString;
+   instructor: text;
+   startTime: TimeString;
+   subject: text;
+ };
+type ClassId = nat;
+type ClassEntry = 
+ record {
+   colorIndex: nat;
+   day: nat;
+   endTime: TimeString;
+   id: ClassId;
+   instructor: text;
+   startTime: TimeString;
+   subject: text;
+ };
+type AddResult = 
+ variant {
+   err: text;
+   ok: ClassEntry;
+ };
+service : {
+  addClassEntry: (input: ClassInput) -> (AddResult);
+  deleteClassEntry: (id: ClassId) -> (DeleteResult);
+  getClasses: () -> (vec ClassEntry) query;
+  updateClassEntry: (id: ClassId, input: ClassInput) -> (UpdateResult);
+}
